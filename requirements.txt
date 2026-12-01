@@ -1,0 +1,2 @@
+# DeadlockX uses Python standard-library modules only.
+# Tkinter is included with most standard Windows Python installations.
